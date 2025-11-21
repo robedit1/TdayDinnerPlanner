@@ -1,0 +1,5 @@
+{
+  "name": "Thanksgiving Dinner Planner",
+  "description": "A comprehensive AI-powered planner for Thanksgiving dinner. Manages recipes, oven schedules, shopping lists, and timeline generation with a focus on prep-ahead tasks.",
+  "requestFramePermissions": []
+}
